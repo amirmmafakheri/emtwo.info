@@ -1,4 +1,5 @@
 .contact-links {
+.contact-links {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
     gap: 0.8rem;
@@ -71,6 +72,10 @@
 
 .contact-icon--chess {
     background: #81b64c;
+}
+
+.contact-icon--discord {
+    background: #5865f2;
 }
 
 .contact-link > span:last-child {
