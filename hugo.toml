@@ -37,11 +37,5 @@ unsafe = true
     url = "/download/"
     weight = 5
 
-  [[menu.main]]
-    identifier = "contact"
-    name = "Contact"
-    url = "/about/#contact"
-    weight = 6
-
 [params]
   showReadingTime = true
