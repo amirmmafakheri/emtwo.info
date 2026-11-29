@@ -22,7 +22,7 @@ showToc = false
 
   <article class="project-card">
     <a class="project-cover" href="https://github.com/amirmmafakheri/passgen" target="_blank" rel="noopener noreferrer" aria-label="View passgen on GitHub">
-      <img src="https://opengraph.githubassets.com/1/amirmmafakheri/passgen" alt="passgen project preview" loading="lazy">
+      <img src="https://raw.githubusercontent.com/amirmmafakheri/passgen/main/passgen-banner.png" alt="PassGen banner from the project README" loading="lazy">
     </a>
     <div class="project-body">
       <h2><a href="https://github.com/amirmmafakheri/passgen" target="_blank" rel="noopener noreferrer">passgen</a></h2>
