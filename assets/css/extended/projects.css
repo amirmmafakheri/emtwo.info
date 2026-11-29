@@ -30,6 +30,18 @@
     outline-offset: 3px;
 }
 
+.post-content .project-card--icon .project-cover {
+    display: grid;
+    place-items: center;
+}
+
+.post-content .project-card--icon .project-cover img {
+    width: 52%;
+    height: 82%;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 12px rgb(0 0 0 / 22%));
+}
+
 .post-content .project-cover {
     display: block;
     aspect-ratio: 2 / 1;
@@ -111,6 +123,11 @@
     object-fit: cover;
 }
 
+.project-dialog-image--contain {
+    height: 20rem;
+    object-fit: contain;
+}
+
 .project-dialog-body {
     padding: 1.5rem;
 }
@@ -132,8 +149,7 @@
     line-height: 1;
 }
 
-.project-dialog-close:focus-visible,
-.project-github-link:focus-visible {
+.project-dialog-close:focus-visible {
     outline: 2px solid var(--primary);
     outline-offset: 3px;
 }
@@ -156,25 +172,93 @@
     color: var(--secondary);
 }
 
-.project-github-link {
+.project-feature-list {
+    display: grid;
+    gap: 0.45rem;
+    margin: 1rem 0 0;
+    padding-left: 1.3rem;
+    color: var(--secondary);
+}
+
+.project-feature-list[hidden] {
+    display: none;
+}
+
+.project-action-link {
     display: inline-flex;
-    min-height: 2.75rem;
+    min-height: 3.25rem;
     align-items: center;
     justify-content: center;
+    gap: 0.8rem;
     margin-top: 1.25rem;
     padding: 0.65rem 1rem;
     border-radius: 8px;
     background: var(--primary);
     color: var(--theme);
     font-weight: 650;
+    box-shadow: 0 8px 20px rgb(0 0 0 / 20%);
+    transition: transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
 }
 
-.project-github-link:hover {
+.project-action-link:hover {
     opacity: 0.86;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgb(0 0 0 / 28%);
+}
+
+.project-action-link:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.project-action-link[aria-disabled="true"] {
+    cursor: default;
+    opacity: 0.82;
+    transform: none;
+}
+
+.project-action-link--bazaar {
+    min-height: 5rem;
+    padding: 0.7rem 1.2rem;
+    border: 1px solid rgb(255 255 255 / 28%);
+    border-radius: 14px;
+    background: linear-gradient(135deg, #81d300, #08a66a);
+    color: #fff;
+    box-shadow: 0 12px 28px rgb(15 166 106 / 35%);
+}
+
+.project-action-link--bazaar:hover {
+    box-shadow: 0 16px 34px rgb(15 166 106 / 45%);
+}
+
+.project-action-logo {
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: contain;
+    filter: drop-shadow(0 5px 8px rgb(0 0 0 / 28%));
+}
+
+.project-action-logo[hidden] {
+    display: none;
+}
+
+.project-action-copy {
+    display: grid;
+    line-height: 1.35;
+}
+
+.project-action-copy small {
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.project-action-copy small[hidden] {
+    display: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .post-content .project-card {
+    .post-content .project-card,
+    .project-action-link {
         transition: none;
     }
 }
