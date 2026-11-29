@@ -40,4 +40,10 @@ My focus is on finding, exploiting, and reporting security flaws in real-world s
 - **Bug Bounty Methodologies** for structured vulnerability hunting.  
 - Practical experience with **threat hunting**, **forensic analysis**, and **incident response** workflows.
 
+<section id="contact" class="about-contact">
+<h2>Get in touch</h2>
+<p>Connect with me through any of these channels.</p>
+{{< contact-links >}}
+</section>
+
 &copy; 2026

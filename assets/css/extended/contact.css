@@ -1,0 +1,107 @@
+.contact-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 0.8rem;
+    margin: 1.25rem 0;
+}
+
+.contact-link {
+    display: flex;
+    min-width: 0;
+    min-height: 4.25rem;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--entry);
+    transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.contact-link:hover {
+    transform: translateY(-2px);
+    border-color: var(--tertiary);
+    box-shadow: 0 8px 18px rgb(0 0 0 / 12%);
+}
+
+.contact-link:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.contact-icon {
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex: 0 0 2.75rem;
+    place-items: center;
+    border-radius: 9px;
+    color: #fff;
+}
+
+.contact-icon svg {
+    width: 1.4rem;
+    height: 1.4rem;
+    fill: currentColor;
+}
+
+.contact-icon--email {
+    background: #d44638;
+}
+
+.contact-icon--email svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2;
+}
+
+.contact-icon--linkedin {
+    background: #0a66c2;
+}
+
+.contact-icon--github {
+    background: #24292f;
+}
+
+.contact-icon--youtube {
+    background: #ff0000;
+}
+
+.contact-icon--chess {
+    background: #81b64c;
+}
+
+.contact-link > span:last-child {
+    display: grid;
+    min-width: 0;
+    line-height: 1.35;
+}
+
+.contact-link strong {
+    color: var(--primary);
+}
+
+.contact-link small {
+    overflow: hidden;
+    color: var(--secondary);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.about-contact {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.about-contact > p {
+    color: var(--secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-link {
+        transition: none;
+    }
+}

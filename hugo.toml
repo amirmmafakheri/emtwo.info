@@ -40,7 +40,7 @@ unsafe = true
   [[menu.main]]
     identifier = "contact"
     name = "Contact"
-    url = "/contact/"
+    url = "/about/#contact"
     weight = 6
 
 [params]
